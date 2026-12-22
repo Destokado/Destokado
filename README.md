@@ -1,52 +1,44 @@
 # Hi, I'm Daniel 👋
 
-Backend Software Engineer based in Barcelona, with 4+ years building distributed systems in Java and AWS at Ocado Technology — one of the world's most technically complex grocery platforms.
+Backend Software Engineer based in Barcelona, with 4+ years at Ocado Technology building event-driven Java microservices on AWS for grocery retailers such as Alcampo, ICA and Morrisons. I like owning a feature from the first client conversation until it runs in production.
 
-## What I work with
+### What I've worked on
 
-**Languages:** Java / Spring Boot · Python  
-**Cloud:** AWS (Lambda, EventBridge, SQS, S3)  
-**Infrastructure:** Docker · CI/CD  
-**Architecture:** Microservices · Serverless · CQRS · Hexagonal Architecture  
-**Identity:** Auth0 · SSO · OAuth2 · OIDC  
-**Observability:** Sentry · Grafana · New Relic · PagerDuty  
-**Security:** Threat Modelling · SNYK · SonarQube · CEH certified  
-**Data:** BigQuery · SQL  
-**Process:** Agile · Scrum · Kanban  
+- **Flexible free trials** for a paid membership product, as tech owner: design record, planning across backend, frontend, UX and payments, and a phased rollout.
+- **Self-service app for retailers** to manage subscriptions and promo codes: I led the design. Together with Python setup scripts, it took back-and-forth with retailers from about 2 weeks to about 5 days.
+- **Customer migration:** part of the team that migrated 5M+ customers between environments.
+- **AI support bot:** drove my team's adoption of an internal bot. It resolved about 70% of domain questions.
+- **On-call, 24/7:** led the response to high-severity incidents, root cause analysis and post-incident reviews.
+- **Engineering Manager for six months** (secondment): a team of 6 working on authentication and SSO, including SSO provider migrations.
 
-## What I've shipped
+### What I'm building with AI
 
-- Owned the **Subscriptions and Receipts domains** for a multi-tenant SaaS platform serving global retailers (Sobeys, Alcampo, ICA, Morrisons)
-- Helped migrate **5M+ active customers** across environments with zero downtime
-- Led **SSO provider migrations** (Auth0, custom SSO) for major retailers as Engineering Manager
-- Built Python tooling that replaced manual spreadsheet workflows and cut support ticket volume significantly
-- Spearheaded a docs initiative that made my team the **2nd in the company to ship an AI support bot**
-- Commanded **P0/P1/P2 production incidents**, including out-of-hours
+I define the product and the architecture, and direct the coding agents that write the code.
 
-## A bit about me
+- **[Job Search Assistant](https://github.com/Destokado/job-search-assistant):** runs on Claude Code. It tailors CVs, tracks applications and prepares interviews, with safeguards against prompt injection and an email reader that uses a local model.
 
-I did a double degree in **Computer Engineering and Videogame Design & Production** at Tecnocampus (UPF) — which means I think about systems *and* about the people who use them.
+### Earlier work
 
-Outside of work I'm a leader in a **Castells (human tower) team**, coordinating up to 50 people in high-pressure live performances.
+- **[Wikipedia content gaps](https://github.com/Destokado/TFG_Informatica)** (Computer Engineering thesis, Python): dashboards and maps that extend the Wikipedia Diversity Observatory, an existing research project.
 
-## Currently
+### What I work with
 
-Open to **Senior Software Engineer** and **Engineering Lead** roles where I can do both: write good code and help a team grow.
+- **Languages:** Java (main) · Python (scripting, data) · SQL
+- **Backend:** Spring Boot · REST APIs · PostgreSQL · microservices · CQRS · hexagonal architecture
+- **Cloud:** AWS (Lambda, EventBridge, SQS, SNS, RDS, S3) · Terraform · Docker (basic) · CI/CD
+- **Identity:** OAuth2 · OIDC · SSO · Auth0
+- **Observability:** Grafana · New Relic · Sentry · PagerDuty
+- **Security and quality:** threat modelling · Snyk · SonarQube · JUnit · Certified Ethical Hacker
+- **AI tools:** Claude Code · GitHub Copilot · MCP
 
-📍 Barcelona &nbsp;·&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/dnavarroi)
+### A bit about me
 
+I did a double degree in Computer Engineering and Videogame Design & Production at Tecnocampus (UPF), so I think about systems and about the people who use them.
 
-<!--
-**Destokado/Destokado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Outside work I'm a leader in a castells (human towers) team, coordinating up to 50 people in live performances.
 
-Here are some ideas to get you started:
+### Currently
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Looking for Backend, Forward Deployed or Product Engineer roles, hybrid in Barcelona or remote in Europe.
+
+📍 Barcelona · 🔗 [LinkedIn](https://www.linkedin.com/in/dnavarroi)
